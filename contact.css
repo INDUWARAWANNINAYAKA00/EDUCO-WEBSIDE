@@ -1,0 +1,175 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px;
+  background: #4b00e0;
+}
+
+.logo {
+  width: 70px;
+}
+
+.title {
+  font-size: 32px;
+  color: white;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: #222;
+  padding: 10px;
+  text-align: center;
+}
+
+.navbar ul {
+  list-style: none;
+}
+
+.navbar li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #00ffff;
+}
+
+/* ===== Container ===== */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+/* ===== Hero ===== */
+.contact-hero {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-hero h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* ===== Grid ===== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+@media(max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Card ===== */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== Form ===== */
+.contact-form {
+  display: grid;
+  gap: 15px;
+}
+
+.form-field label {
+  font-weight: bold;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: #4b00e0;
+  outline: none;
+}
+
+/* Checkbox */
+.form-check {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Buttons */
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-primary {
+  background: #4b00e0;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #3200a0;
+}
+
+.btn-secondary {
+  background: #ddd;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #fa0011;
+}
+
+/* ===== Contact Info ===== */
+.contact-list {
+  list-style: none;
+  line-height: 1.8;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}

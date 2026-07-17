@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us | EDU-CO Education Institute</title>
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <img src="img/p1.jpeg" alt="logo" class="logo">
+    <h1 class="title">EDU - CO EDUCATION INSTITUTE</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home Page</a></li>
+      <li><a href="ourFacilities.html">Our Facilities</a></li>
+      <li><a href="aboutUs.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main -->
+  <main class="container">
+
+    <section class="contact-hero">
+      <h1>Contact Us</h1>
+      <p class="lead">
+        ඔබට ප්‍රශ්නයක්, යෝජනාවක්, හෝ සහය අවශ්‍යද? පහත form එක පුරවන්න.  
+        Need help or have a query? Fill out the form below.
+      </p>
+    </section>
+
+    <section class="contact-grid">
+
+      <!-- Form -->
+      <div class="card">
+        <h2>Send us a message</h2>
+
+        <form class="contact-form">
+
+          <div class="form-field">
+            <label for="name">නම / Name</label>
+            <input type="text" id="name" placeholder="Induwara Perera" required>
+          </div>
+
+          <div class="form-field">
+            <label for="email">ඊමේල් / Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">දුරකථන / Phone (optional)</label>
+            <input type="tel" id="phone" placeholder="+94 77 123 4567">
+          </div>
+
+          <div class="form-field">
+            <label for="department">අංශය / Department</label>
+            <select id="department" required>
+              <option value="">Select a department</option>
+              <option>Administration</option>
+              <option>HRM</option>
+              <option>Academic</option>
+              <option>IT</option>
+              <option>Examinations</option>
+              <option>Student Affairs</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="subject">විෂය / Subject</label>
+            <input type="text" id="subject" required>
+          </div>
+
+          <div class="form-field">
+            <label for="message">පණිවිඩය / Message</label>
+            <textarea id="message" rows="5" required></textarea>
+          </div>
+
+          <div class="form-check">
+            <input type="checkbox" required>
+            <label>I agree to be contacted.</label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Send</button>
+            <button type="reset" class="btn-secondary">Clear</button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <aside class="card">
+        <h2>Contact Information</h2>
+        <ul class="contact-list">
+          <li><strong>Address:</strong> Kurunegala, Sri Lanka</li>
+          <li><strong>Phone:</strong> +94 XX XXX XXXX</li>
+          <li><strong>Email:</strong> educo@gmail.com</li>
+          
+        </ul>
+      </aside>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 EDU-CO Education Institute. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

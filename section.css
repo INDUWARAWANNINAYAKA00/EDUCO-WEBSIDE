@@ -1,0 +1,11 @@
+
+.header {
+    display: flex;
+    align-items: center;        /* vertically align logo & text */
+    justify-content: center;
+    padding: 15px;
+    background-color: #3012c8; /* optional */
+}
+
+
+
